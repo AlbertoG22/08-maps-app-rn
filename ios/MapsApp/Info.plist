@@ -55,5 +55,16 @@
 	<array>
 		<string>Ionicons.ttf</string>
 	</array>
+
+  <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+  <string>Necesito tu ubicación para mosrtrar el mapa</string>
+  <key>NSLocationTemporaryUsageDescriptionDictionary</key>
+  <dict>
+    <key>YOUR-PURPOSE-KEY</key>
+    <string>Necesito tu ubicación para mosrtrar el mapa</string>
+  </dict>
+  <key>NSLocationWhenInUseUsageDescription</key>
+  <string>Necesito tu ubicación para mosrtrar el mapa</string>
+
 </dict>
 </plist>
