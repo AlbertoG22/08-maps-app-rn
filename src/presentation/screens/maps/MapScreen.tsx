@@ -1,11 +1,9 @@
-import React from 'react';
 import { Text, View } from 'react-native';
-import { StackNavigator } from '../../navigation/StackNavigator';
 
 export const MapScreen = () => {
   return (
-    <View>
-      <StackNavigator />
+    <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
+      <Text>MapScreen</Text>
     </View>
   );
 };
