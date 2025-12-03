@@ -11,9 +11,13 @@ export const PermissionsChecker = ({children}: PropsWithChildren) => {
 
   useEffect( () => {
     if( locationStatus === 'granted' ) {
-      navigation.navigate('MapScreen');
+      navigation.reset({
+        routes: [{ name: 'MapScreen' }],
+      });
     } else if( locationStatus !== 'undetermined') {
-      navigation.navigate('PermissionsScreen');
+      navigation.reset({
+        routes: [{ name: 'PermissionsScreen' }],
+      });
     }
 
   }, [locationStatus]);
